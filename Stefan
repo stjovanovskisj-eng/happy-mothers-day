@@ -1,0 +1,25 @@
+# -------------------------------
+# GITHUB PROJECT SETUP COMMANDS
+# -------------------------------
+
+# 1. Initialize a new Git repository
+git init
+
+# 2. Add all files (server.js, public folder, uploads folder, render.yaml, package.json)
+git add .
+
+# 3. Commit the project
+git commit -m "Initial Mother's Day site commit with backend, slideshow, galleries, uploads"
+
+# 4. Add your GitHub repository as the remote
+# Replace YOUR-USERNAME and YOUR-REPO-NAME below:
+
+git remote add origin [github.com](https://github.com/st.jovanovski.sj@gmail.com/happy-mothers-day.git)
+
+# 5. Push everything to GitHub
+git branch -M main
+git push -u origin main
+
+
+# After pushing:
+# Connect this repo to Render and deploy.
